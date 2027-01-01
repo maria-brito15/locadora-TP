@@ -181,4 +181,4 @@ npm run lint                      # ESLint
 
 ---
 
-Desenvolvido por [Maria Brito](https://dudabrito.netlify.app/)
+Desenvolvido por [Duda P. Brito](https://dudabrito.netlify.app/)
